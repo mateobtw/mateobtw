@@ -24,15 +24,15 @@ También puedes ver:
 <p>
   <picture><source media="(prefers-color-scheme: dark)" srcset="assets/iconos/python-oscuro.svg"><img src="assets/iconos/python-claro.svg" width="48" alt="Python"></picture>
   <picture><source media="(prefers-color-scheme: dark)" srcset="assets/iconos/postgresql-oscuro.svg"><img src="assets/iconos/postgresql-claro.svg" width="48" alt="PostgreSQL"></picture>
-  <img src="assets/iconos/mongodb.svg" width="48" alt="MongoDB">
-  <img src="assets/iconos/scikitlearn.svg" width="48" alt="scikit-learn">
-  <img src="assets/iconos/fastapi.svg" width="48" alt="FastAPI">
-  <img src="assets/iconos/docker.svg" width="48" alt="Docker">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/iconos/mongodb.svg"><img src="assets/iconos/mongodb.svg" width="48" alt="MongoDB"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/iconos/scikitlearn.svg"><img src="assets/iconos/scikitlearn.svg" width="48" alt="scikit-learn"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/iconos/fastapi.svg"><img src="assets/iconos/fastapi.svg" width="48" alt="FastAPI"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/iconos/docker.svg"><img src="assets/iconos/docker.svg" width="48" alt="Docker"></picture>
   <picture><source media="(prefers-color-scheme: dark)" srcset="assets/iconos/jenkins-oscuro.svg"><img src="assets/iconos/jenkins-claro.svg" width="48" alt="Jenkins"></picture>
   <picture><source media="(prefers-color-scheme: dark)" srcset="assets/iconos/aws-oscuro.svg"><img src="assets/iconos/aws-claro.svg" width="48" alt="AWS"></picture>
-  <img src="assets/iconos/git.svg" width="48" alt="Git">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/iconos/git.svg"><img src="assets/iconos/git.svg" width="48" alt="Git"></picture>
   <picture><source media="(prefers-color-scheme: dark)" srcset="assets/iconos/gitlab-oscuro.svg"><img src="assets/iconos/gitlab-claro.svg" width="48" alt="GitLab"></picture>
   <picture><source media="(prefers-color-scheme: dark)" srcset="assets/iconos/java-oscuro.svg"><img src="assets/iconos/java-claro.svg" width="48" alt="Java"></picture>
-  <img src="assets/iconos/cpp.svg" width="48" alt="C++">
-  <img src="assets/iconos/javascript.svg" width="48" alt="JavaScript">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/iconos/cpp.svg"><img src="assets/iconos/cpp.svg" width="48" alt="C++"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/iconos/javascript.svg"><img src="assets/iconos/javascript.svg" width="48" alt="JavaScript"></picture>
 </p>
