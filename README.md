@@ -12,10 +12,10 @@ Estudio Computación en la Escuela Politécnica Nacional, en Quito, y voy en 8.�
 Para empezar, [prueba la demo del RAG](https://huggingface.co/spaces/mateobtw18/arxiv-rag-search): pregúntale algo en inglés sobre papers de arXiv. Si lleva rato sin uso, tarda un poco en despertar.
 
 <p align="center">
-  <a href="https://github.com/mateobtw/rag-arxiv-papers"><img src="assets/rag.svg" width="410" alt="RAG sobre papers de arXiv: responde con citas, o dice que no sabe"></a>
-  <a href="https://github.com/mateobtw/recuperacion-de-informacion"><img src="assets/buscadores.svg" width="410" alt="Buscadores paso a paso: del índice invertido a la búsqueda con CLIP"></a>
-  <a href="https://github.com/mateobtw/simulacion-tiro-parabolico"><img src="assets/parabolico.svg" width="410" alt="Tiro parabólico: dónde cae un objeto lanzado sobre un cañón"></a>
-  <a href="https://github.com/mateobtw/conjunto-mandelbrot"><img src="assets/mandelbrot.svg" width="410" alt="Conjunto de Mandelbrot: un fractal con zoom, hecho en equipo"></a>
+  <a href="https://github.com/mateobtw/rag-arxiv-papers"><img src="assets/rag.svg" width="380" alt="RAG sobre papers de arXiv: responde con citas, o dice que no sabe"></a>
+  <a href="https://github.com/mateobtw/recuperacion-de-informacion"><img src="assets/buscadores.svg" width="380" alt="Buscadores paso a paso: del índice invertido a la búsqueda con CLIP"></a>
+  <a href="https://github.com/mateobtw/simulacion-tiro-parabolico"><img src="assets/parabolico.svg" width="380" alt="Tiro parabólico: dónde cae un objeto lanzado sobre un cañón"></a>
+  <a href="https://github.com/mateobtw/conjunto-mandelbrot"><img src="assets/mandelbrot.svg" width="380" alt="Conjunto de Mandelbrot: un fractal con zoom, hecho en equipo"></a>
 </p>
 
 También puedes ver:
