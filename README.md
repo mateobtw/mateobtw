@@ -6,7 +6,7 @@ Hago mi tesis en el Laboratorio de Ciencia de Datos ADA de la EPN: convierto un 
 
 <p align="center">
   <a href="https://github.com/mateobtw/rag-arxiv-papers"><img src="assets/rag.svg" width="380" alt="RAG sobre papers de arXiv: responde con citas, o dice que no sabe"></a>
-  <a href="https://github.com/Vladimirjon/NASA_PlanetX_SPHEREX"><img src="assets/copernix.svg" width="380" alt="Copernix: ganador local en NASA Space Apps 2026. Muestra cómo se mueve una estrella entre dos fechas"></a>
+  <a href="https://github.com/Vladimirjon/NASA_PlanetX_SPHEREX"><img src="assets/copernix.svg" width="380" alt="Copernix: ganador en “Mejor uso de los datos” de NASA Space Apps 2026, sede Sangolquí. Muestra cómo se mueve una estrella entre dos fechas"></a>
   <a href="https://github.com/mateobtw/ML-zoomcamp-2026"><img src="assets/zoomcamp.svg" width="380" alt="ML Zoomcamp 2026: de la regresión a un modelo en una API"></a>
   <a href="https://github.com/mateobtw/conjunto-mandelbrot"><img src="assets/mandelbrot.svg" width="380" alt="Conjunto de Mandelbrot: fractales con zoom, hechos en equipo"></a>
 </p>
